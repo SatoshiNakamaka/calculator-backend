@@ -3,7 +3,7 @@
 A RESTful calculator backend built with **Node.js**, **Express**, and **TypeScript**, featuring JWT authentication (registration, case-sensitive login, and server-side token revocation on logout), a custom Shunting-Yard math engine (no `eval()`), per-user 24-hour calculation history, and automated Supertest integration tests.
 
 ## Live Deployed URL
-https://<your-render-service>.onrender.com
+https://(https://mahi-calculator-backend.onrender.com)
 
 ## API Endpoints
 
