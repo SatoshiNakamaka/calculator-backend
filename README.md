@@ -36,21 +36,21 @@ https://(https://mahi-calculator-backend.onrender.com)
 ## Quick Test Example (`curl`)
 ```bash
 # 1. Register
-curl -X POST https://<your-render-service>[.onrender.com/api/auth/register](https://.onrender.com/api/auth/register) \
+curl -X POST https://<mahi-calculator-backend>[.onrender.com/api/auth/register](https://.onrender.com/api/auth/register) \
   -H "Content-Type: application/json" \
   -d '{"email":"demo@example.com","password":"Calc@2026","confirmPassword":"Calc@2026"}'
 
 # 2. Login (copy the returned "token")
-curl -X POST https://<your-render-service>[.onrender.com/api/auth/login](https://.onrender.com/api/auth/login) \
+curl -X POST https://<mahi-calculator-backend>[.onrender.com/api/auth/login](https://.onrender.com/api/auth/login) \
   -H "Content-Type: application/json" \
   -d '{"email":"demo@example.com","password":"Calc@2026"}'
 
 # 3. Calculate
-curl -X POST https://<your-render-service>[.onrender.com/api/calculator/calculate](https://.onrender.com/api/calculator/calculate) \
+curl -X POST https://<mahi-calculator-backend>[.onrender.com/api/calculator/calculate](https://.onrender.com/api/calculator/calculate) \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <TOKEN>" \
   -d '{"expression":"(12 + 8) * 3"}'
 
 # 4. Logout (revokes token immediately)
-curl -X POST https://<your-render-service>[.onrender.com/api/auth/logout](https://.onrender.com/api/auth/logout) \
+curl -X POST https://<mahi-calculator-backend>[.onrender.com/api/auth/logout](https://.onrender.com/api/auth/logout) \
   -H "Authorization: Bearer <TOKEN>"
